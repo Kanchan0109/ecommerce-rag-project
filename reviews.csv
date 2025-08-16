@@ -1,0 +1,12 @@
+product_id,review_text,label,stars
+P001,Great bass and ANC works well in the metro. Battery lasts a week for me.,positive,5
+P001,"Fit is a bit loose for running, but overall sound quality is crisp.",neutral,4
+P001,Connection drops occasionally outdoors.,negative,3
+P002,"Super comfortable for long sessions, ANC blocks office chatter.",positive,5
+P002,Slight hiss with ANC on at low volumes.,neutral,4
+P003,Fast boot and compile times. Display could be brighter.,positive,4
+P003,"Lightweight, but the fan can get loud under load.",neutral,3
+P004,Accurate GPS and heart rate. Battery meets the claim.,positive,5
+P004,App needs polish but features are great for the price.,neutral,4
+P005,Autofocus is insanely good for tracking kids and pets.,positive,5
+P005,Low-light performance is solid. IBIS helps a lot.,positive,5
